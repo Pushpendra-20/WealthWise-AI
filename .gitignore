@@ -1,0 +1,33 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.runtime/
+.pytest_cache/
+.coverage
+htmlcov/
+# Private configuration, databases and exports
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+uploads/
+exports/
+test-results/
+# Generated market data, features and trusted local estimators
+data/radar/*
+!data/radar/.gitkeep
+*.joblib
+*.pkl
+# Frontend build/dependencies
+frontend/node_modules/
+frontend/dist/
+# Local tools / OS files
+.codex_stage/
+.idea/
+.DS_Store
+Thumbs.db
